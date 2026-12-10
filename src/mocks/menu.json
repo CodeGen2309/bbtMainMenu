@@ -1,0 +1,224 @@
+[
+  {
+    "ID": "538",
+    "NAME": "Строительные материалы",
+    "SORT": "500",
+    "DEPTH_LEVEL": "1",
+    "ITEMS": [
+      {
+        "ID": 170369,
+        "NAME": "Интернет-магазин",
+        "CODE": "",
+        "SORT": 100,
+        "DETAIL_PICTURE": 246975,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/catalog\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ruhttps:\/\/belbeton.ru\/upload\/iblock\/c3e\/wxbaq3ail839d3ieuc4v1j40xytl33kc.webp"
+      },
+      {
+        "ID": 170370,
+        "NAME": "Представительства в городах",
+        "CODE": "",
+        "SORT": 200,
+        "DETAIL_PICTURE": 246977,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/contacts\/representatives-in-other-cities\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/337\/3z6aex6ra72tcq5aryxphh9x163pxxed.jpg"
+      },
+      {
+        "ID": 170371,
+        "NAME": "Галерея",
+        "CODE": "",
+        "SORT": 300,
+        "DETAIL_PICTURE": 246979,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/gallery\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/cdf\/xbn7tlmidpvlyx3djoocqbc2lzx8ovx7.jpeg"
+      },
+      {
+        "ID": 170372,
+        "NAME": "Контакты",
+        "CODE": "",
+        "SORT": 400,
+        "DETAIL_PICTURE": 246981,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/contacts\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/ed1\/qlrc23ri820cdm81i8ncsd3xmoyt6cjx.jpg"
+      },
+      {
+        "ID": 170373,
+        "NAME": "Акции и скидки",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246983,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/promotions-and-discounts\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/877\/g3cenbmgwcskknpstrqmhw3r1v51qvpe.webp"
+      },
+      {
+        "ID": 170374,
+        "NAME": "Новости",
+        "CODE": "",
+        "SORT": 600,
+        "DETAIL_PICTURE": 246985,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/news\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/bee\/dyn65q9b9l1n1r9lldbtm8yc4kivdbtc.jpg"
+      },
+      {
+        "ID": 170375,
+        "NAME": "Прайс-лист",
+        "CODE": "",
+        "SORT": 700,
+        "DETAIL_PICTURE": 246987,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/building-materials\/price-list\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/e16\/mvloa80ml05r1qjibjpunr1ar7lzkf79.jpg"
+      }
+    ]
+  },
+  {
+    "ID": "539",
+    "NAME": "Недвижимость",
+    "SORT": "500",
+    "DEPTH_LEVEL": "1",
+    "ITEMS": [
+      {
+        "ID": 170376,
+        "NAME": "Информация о застройщике",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246989,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/about-the-builder\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/d31\/53qozsi2cmavrmfw8se1kqgssqijci49.jpg"
+      },
+      {
+        "ID": 170377,
+        "NAME": "Объекты строительства",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246991,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/construction\/buildings\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/227\/d4ldb74f2s0b9qhu033o1s8skrch9dnx.jpg"
+      },
+      {
+        "ID": 170378,
+        "NAME": "Прайс-лист",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246993,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/price-list-for-property\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/b70\/ng5dy5rbukis14ticxyta14ddxbqze7s.jpg"
+      },
+      {
+        "ID": 170379,
+        "NAME": "Коммерческая недвижимость",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246995,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/construction\/commercial-spaces\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/650\/wgbanfew8eg1rb666iixahkf6ithfiy1.jpg"
+      },
+      {
+        "ID": 170380,
+        "NAME": "Гаражи и автостоянки",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246997,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/construction\/garages\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/8a9\/ilmncvfr9h0boy82wxugctsqj7utub5m.jpg"
+      },
+      {
+        "ID": 170381,
+        "NAME": "Акции и скидки",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 246999,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/promotions-and-discounts\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/5f3\/xuet77agram89m69rixkmnqmq57marf0.jpg"
+      },
+      {
+        "ID": 170382,
+        "NAME": "Как купить",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247001,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/how-to-buy\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/fe7\/0ioqllsb4fdl794qy7uuurbj5t9tn4tv.jpg"
+      },
+      {
+        "ID": 170383,
+        "NAME": "Центр оформления недвижимости",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247003,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/clearance-center\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/a5e\/6zwun8ma6ydtx6144h70r8g5basyiw8n.jpg"
+      },
+      {
+        "ID": 170384,
+        "NAME": "Вопрос-ответ",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247005,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/real-estate\/question-answer\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/ab4\/kshiqql8gaqfdoef3qmq5pc5xki4k3cw.jpg"
+      }
+    ]
+  },
+  {
+    "ID": "540",
+    "NAME": "ЖНК",
+    "SORT": "500",
+    "DEPTH_LEVEL": "1",
+    "ITEMS": [
+      {
+        "ID": 170389,
+        "NAME": "ЖНК - это...",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247007,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/wnc-is\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/0df\/etnpat3qmdy8a1c871go89yn1m0tx0o2.jpg"
+      },
+      {
+        "ID": 170390,
+        "NAME": "Подобрать квартиру в ЖНК",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247009,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/real-estate\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/ab9\/dr150ue2mz7z6433xh1vimxguubrdkac.webp"
+      },
+      {
+        "ID": 170391,
+        "NAME": "Как вступить",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247011,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/how-to-join\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/b2f\/4khmi9t2ulxotv0osov5gnmtzl7xuw3h.jpg"
+      },
+      {
+        "ID": 170392,
+        "NAME": "Акции",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247013,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/stock\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/814\/rhrwt3n9fxsyka48amn9rbk8chmi7ddw.jpg"
+      },
+      {
+        "ID": 170393,
+        "NAME": "Калькулятор пайщика",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247015,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/methods-of-redemption-of-housing-calculator-shareholder\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/9af\/7utk0j3podr8es3x13hg7ech8kty73ng.webp"
+      },
+      {
+        "ID": 170394,
+        "NAME": "Новости",
+        "CODE": "",
+        "SORT": 500,
+        "DETAIL_PICTURE": 247017,
+        "MENU_ITEM_LINK": "https:\/\/belbeton.ru\/wnc\/the-answers-to-the-questions\/",
+        "PICTURE_FILE": "https:\/\/belbeton.ru\/upload\/iblock\/030\/mhbbphe2occ16qdtqy8csaq6k9yejcn6.jpg"
+      }
+    ]
+  }
+]
